@@ -107,3 +107,4 @@
 {"event": "result", "id": "forest:2026-12-01", "sym": "FOREST", "price_after": 0.02829861073128817, "price_after_time_ms": 1796085061697, "written_utc": "2026-12-01T00:41:04Z"}
 {"event": "result", "id": "fun:2026-12-01", "sym": "FUN", "price_after": 0.01163182698968667, "price_after_time_ms": 1796085061697, "written_utc": "2026-12-01T00:41:04Z"}
 {"event": "result", "id": "aio:2026-12-02", "sym": "AIO", "price_after": 0.02887387605545161, "price_after_time_ms": 1796171461833, "written_utc": "2026-12-02T00:41:03Z"}
+{"event": "recorded", "id": "slx:2026-12-04", "sym": "SLX", "unlock_date_utc": "2026-12-04T15:00:00+00:00", "share_of_circulating": 0.1082, "type": "linear", "value_usd": 5272303, "recorded_utc": "2026-12-02T01:31:01+00:00", "price_at_record": 0.028276399974052704, "price_time_ms": 1796175061426, "expectation": "strong unlock: in our archive 68 of 100 were weaker than BTC in the 7 days before; market data, not a trade"}
