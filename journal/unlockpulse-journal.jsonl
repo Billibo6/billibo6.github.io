@@ -113,3 +113,4 @@
 {"event": "recorded", "id": "jct:2026-12-10", "sym": "JCT", "unlock_date_utc": "2026-12-10T00:00:00+00:00", "share_of_circulating": 0.1158, "type": "linear", "value_usd": 1868940, "recorded_utc": "2026-12-02T18:31:01+00:00", "price_at_record": 0.0014503650738858147, "price_time_ms": 1796236261823, "expectation": "strong unlock: in our archive 68 of 100 were weaker than BTC in the 7 days before; market data, not a trade"}
 {"event": "result", "id": "rls:2026-12-01", "sym": "RLS", "price_after": 0, "price_after_time_ms": null, "written_utc": "2026-12-03T00:41:03Z"}
 {"event": "result", "id": "bigtime:2026-12-03", "sym": "BIGTIME", "price_after": 0.004236, "price_after_time_ms": 1796257861949, "written_utc": "2026-12-03T00:41:03Z"}
+{"event": "result", "id": "slx:2026-12-04", "sym": "SLX", "price_after": 2.7473263286450604e-05, "price_after_time_ms": 1796398261897, "written_utc": "2026-12-04T15:41:03Z"}
