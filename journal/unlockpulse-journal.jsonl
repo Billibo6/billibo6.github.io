@@ -154,3 +154,4 @@
 {"event": "recorded", "id": "bless:2026-12-23", "sym": "BLESS", "unlock_date_utc": "2026-12-23T00:00:00+00:00", "share_of_circulating": 0.1498, "type": "linear", "value_usd": 4149154, "recorded_utc": "2026-12-15T18:31:02+00:00", "price_at_record": 0.010331931450660314, "price_time_ms": 1797359462130, "expectation": "strong unlock: in our archive 68 of 100 were weaker than BTC in the 7 days before; market data, not a trade"}
 {"event": "result", "id": "thq:2026-12-16", "sym": "THQ", "price_after": 0.004598713661682676, "price_after_time_ms": 1797381061265, "written_utc": "2026-12-16T00:41:04Z"}
 {"event": "result", "id": "roll:2026-12-16", "sym": "ROLL", "price_after": 0.05203391347932149, "price_after_time_ms": 1797381061265, "written_utc": "2026-12-16T00:41:04Z"}
+{"event": "result", "id": "gps:2026-12-16", "sym": "GPS", "price_after": 0.006400195447464999, "price_after_time_ms": 1797406261573, "written_utc": "2026-12-16T07:41:04Z"}
