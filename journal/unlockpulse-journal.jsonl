@@ -155,3 +155,5 @@
 {"event": "result", "id": "thq:2026-12-16", "sym": "THQ", "price_after": 0.004598713661682676, "price_after_time_ms": 1797381061265, "written_utc": "2026-12-16T00:41:04Z"}
 {"event": "result", "id": "roll:2026-12-16", "sym": "ROLL", "price_after": 0.05203391347932149, "price_after_time_ms": 1797381061265, "written_utc": "2026-12-16T00:41:04Z"}
 {"event": "result", "id": "gps:2026-12-16", "sym": "GPS", "price_after": 0.006400195447464999, "price_after_time_ms": 1797406261573, "written_utc": "2026-12-16T07:41:04Z"}
+{"event": "result", "id": "re:2026-12-17", "sym": "RE", "price_after": 0.1613775764222221, "price_after_time_ms": 1797467461622, "written_utc": "2026-12-17T00:41:04Z"}
+{"event": "result", "id": "apm:2026-12-17", "sym": "APM", "price_after": 0.003212855109971571, "price_after_time_ms": 1797467461622, "written_utc": "2026-12-17T00:41:04Z"}
