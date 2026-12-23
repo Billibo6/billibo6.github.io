@@ -178,3 +178,4 @@
 {"event": "result", "id": "reppo:2026-12-22", "sym": "REPPO", "price_after": 0.01120475044306846, "price_after_time_ms": 1797899462113, "written_utc": "2026-12-22T00:41:04Z"}
 {"event": "result", "id": "zylo:2026-12-23", "sym": "ZYLO", "price_after": 0.023840653758698357, "price_after_time_ms": 1797985861880, "written_utc": "2026-12-23T00:41:04Z"}
 {"event": "result", "id": "bless:2026-12-23", "sym": "BLESS", "price_after": 0.009342, "price_after_time_ms": 1797985861880, "written_utc": "2026-12-23T00:41:04Z"}
+{"event": "recorded", "id": "por:2026-12-30", "sym": "POR", "unlock_date_utc": "2026-12-30T15:00:00+00:00", "share_of_circulating": 0.5284, "type": "cliff", "value_usd": 178975, "recorded_utc": "2026-12-23T09:31:01+00:00", "price_at_record": 8.948763642281261e-05, "price_time_ms": 1798018261782, "expectation": "strong unlock: in our archive 68 of 100 were weaker than BTC in the 7 days before; market data, not a trade"}
