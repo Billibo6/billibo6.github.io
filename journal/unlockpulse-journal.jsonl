@@ -190,3 +190,4 @@
 {"event": "result", "id": "gua:2026-12-27", "sym": "GUA", "price_after": 0.008841712878559919, "price_after_time_ms": 1798389061860, "written_utc": "2026-12-27T17:41:03Z"}
 {"event": "result", "id": "pipe:2026-12-26", "sym": "PIPE", "price_after": 0, "price_after_time_ms": null, "written_utc": "2026-12-28T01:41:04Z"}
 {"event": "result", "id": "pros:2026-12-28", "sym": "PROS", "price_after": 0.5720379531551122, "price_after_time_ms": 1798417862094, "written_utc": "2026-12-28T01:41:04Z"}
+{"event": "recorded", "id": "cyc:2027-01-04", "sym": "CYC", "unlock_date_utc": "2027-01-04T11:00:00+00:00", "share_of_circulating": 0.1154, "type": "linear", "value_usd": 535666, "recorded_utc": "2026-12-28T05:31:01+00:00", "price_at_record": 0.03020385081265973, "price_time_ms": 1798435861191, "expectation": "strong unlock: in our archive 68 of 100 were weaker than BTC in the 7 days before; market data, not a trade"}
